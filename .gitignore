@@ -1,0 +1,9 @@
+.env
+.env.local
+*.log
+*.p12
+*.crt
+*.key
+node_modules/
+.DS_Store
+data/

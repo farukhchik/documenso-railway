@@ -1,0 +1,13 @@
+# Railway config for Documenso
+
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Documenso serves the app on the root path.
+healthcheckPath = "/"
+healthcheckTimeout = 300
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 10
+numReplicas = 1
